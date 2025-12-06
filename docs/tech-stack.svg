@@ -1,0 +1,144 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Título -->
+  <text x="400" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="bold"
+        text-anchor="middle" fill="#CBD5E1">
+    Stack Tecnológico
+  </text>
+
+  <!-- Capa 1: Deep Learning -->
+  <g id="layer-dl">
+    <rect x="100" y="60" width="600" height="80" fill="#DDD6FE" stroke="#7C3AED"
+          stroke-width="2" rx="8"/>
+    <text x="400" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold"
+          text-anchor="middle" fill="#5B21B6">Deep Learning</text>
+
+    <g transform="translate(210, 95)">
+      <rect width="120" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="60" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#7C3AED">PyTorch 2.0</text>
+    </g>
+
+    <g transform="translate(350, 95)">
+      <rect width="100" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="50" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#7C3AED">U-Net</text>
+    </g>
+
+    <g transform="translate(470, 95)">
+      <rect width="120" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="60" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#7C3AED">ResNet34</text>
+    </g>
+  </g>
+
+  <!-- Capa 2: Visión por Computador -->
+  <g id="layer-cv">
+    <rect x="100" y="160" width="600" height="80" fill="#BFDBFE" stroke="#2563EB"
+          stroke-width="2" rx="8"/>
+    <text x="400" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="bold"
+          text-anchor="middle" fill="#1E40AF">Visión por Computador</text>
+
+    <g transform="translate(250, 195)">
+      <rect width="130" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="65" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#2563EB">OpenCV 4.8</text>
+    </g>
+
+    <g transform="translate(410, 195)">
+      <rect width="140" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="70" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#2563EB">Albumentations</text>
+    </g>
+  </g>
+
+  <!-- Capa 3: Procesamiento de Datos -->
+  <g id="layer-data">
+    <rect x="100" y="260" width="600" height="80" fill="#BBF7D0" stroke="#059669"
+          stroke-width="2" rx="8"/>
+    <text x="400" y="285" font-family="Arial, sans-serif" font-size="14" font-weight="bold"
+          text-anchor="middle" fill="#065F46">Procesamiento de Datos</text>
+
+    <g transform="translate(190, 295)">
+      <rect width="90" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="45" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#059669">NumPy</text>
+    </g>
+
+    <g transform="translate(300, 295)">
+      <rect width="90" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="45" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#059669">Pillow</text>
+    </g>
+
+    <g transform="translate(410, 295)">
+      <rect width="100" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="50" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#059669">scikit-image</text>
+    </g>
+
+    <g transform="translate(530, 295)">
+      <rect width="80" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="40" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#059669">Pandas</text>
+    </g>
+  </g>
+
+  <!-- Capa 4: Frontend -->
+  <g id="layer-frontend">
+    <rect x="100" y="360" width="290" height="80" fill="#FBCFE8" stroke="#DB2777"
+          stroke-width="2" rx="8"/>
+    <text x="245" y="385" font-family="Arial, sans-serif" font-size="14" font-weight="bold"
+          text-anchor="middle" fill="#BE185D">Frontend</text>
+
+    <g transform="translate(120, 395)">
+      <rect width="80" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="40" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#DB2777">React</text>
+    </g>
+
+    <g transform="translate(215, 395)">
+      <rect width="80" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="40" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#DB2777">JSZip</text>
+    </g>
+
+    <g transform="translate(310, 395)">
+      <rect width="60" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="30" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#DB2777">CSS3</text>
+    </g>
+  </g>
+
+  <!-- Capa 5: Infraestructura -->
+  <g id="layer-infra">
+    <rect x="410" y="360" width="290" height="80" fill="#FEF3C7" stroke="#F59E0B"
+          stroke-width="2" rx="8"/>
+    <text x="555" y="385" font-family="Arial, sans-serif" font-size="14" font-weight="bold"
+          text-anchor="middle" fill="#92400E">Infraestructura</text>
+
+    <g transform="translate(470, 395)">
+      <rect width="80" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="40" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#F59E0B">GitHub</text>
+    </g>
+
+    <g transform="translate(570, 395)">
+      <rect width="70" height="35" fill="#FFFFFF" opacity="0.9" rx="6"/>
+      <text x="35" y="23" font-family="Arial, sans-serif" font-size="13" font-weight="600"
+            text-anchor="middle" fill="#F59E0B">CUDA</text>
+    </g>
+  </g>
+
+  <!-- Licencias -->
+  <g id="licenses">
+    <rect x="100" y="460" width="290" height="30" fill="#F3F4F6" stroke="#CBD5E1"
+          stroke-width="1" rx="4"/>
+    <text x="245" y="481" font-family="Arial, sans-serif" font-size="11"
+          text-anchor="middle" fill="#64748B">Licencia MIT: Código + Anotación</text>
+
+    <rect x="410" y="460" width="290" height="30" fill="#F3F4F6" stroke="#CBD5E1"
+          stroke-width="1" rx="4"/>
+    <text x="555" y="481" font-family="Arial, sans-serif" font-size="11"
+          text-anchor="middle" fill="#64748B">Copyright: Visor Web</text>
+  </g>
+</svg>
