@@ -24,7 +24,7 @@ El sistema permite inspeccionar automáticamente fotografías de muelles y gener
 
 ### Entrada
 - Fotografías RGB de paramentos de muelles
-- Resolución: mínimo 1920x1080px
+- Resolución: 1920x1080px
 
 ### Salida
 - Máscaras binarias PNG (blanco = grieta, negro = fondo)
@@ -40,16 +40,24 @@ El sistema permite inspeccionar automáticamente fotografías de muelles y gener
 
 **Objetivo**: Identificar la región del paramento del muelle en la imagen completa
 
-- **Arquitectura**: U-Net + ResNet34 encoder
-- **Dataset**: 400 imágenes (320 train/val, 80 test)
-- **Precisión**: ~96.5% Dice Score
-- **Resultado**: `models/docks.pth`
+#### 1.1. Anotación Manual
 
-Anotación manual mediante herramienta de polígonos (modo creación):
+Creación de máscaras de entrenamiento mediante herramienta de polígonos (modo creación):
+
+- 320 máscaras train/val
+- 80 máscaras test
 
 [![Annotation Tool](docs/annotation-tool.png)](https://github.com/valeriaaguilaronofre/paramento-muelle-segmentacion/annotation-tool/)
 
 **Acceso**: [Herramienta de Anotación](https://github.com/valeriaaguilaronofre/paramento-muelle-segmentacion/annotation-tool/)
+
+#### 1.2. Entrenamiento U-Net
+
+- **Arquitectura**: U-Net + ResNet34 encoder
+- **Pre-entrenamiento**: ImageNet
+- **Dataset**: 400 imágenes (320 train/val, 80 test)
+- **Precisión**: ~96.5% Dice Score
+- **Resultado**: `models/docks.pth`
 
 ### Fase 2: Detección de Grietas
 
@@ -102,7 +110,7 @@ Aplicación web para ejecutar el modelo entrenado y visualizar resultados:
 [![Web Viewer](docs/map-viewer.png)](https://www.paramento-muelle-segmentacion.es/index.html)
 
 **Funcionalidades**:
-- Carga de imágenes individuales o lotes
+- Carga de imágenes individuales
 - Ejecución del modelo `cracks.pth`
 - Visualización interactiva de resultados
 - Descarga de máscaras y métricas
@@ -148,17 +156,12 @@ python scripts/train.py data/ --epochs 50
 
 ### 2. Evaluar Modelo
 ```bash
-python scripts/test.py data/ models/best_model.pth
+python scripts/test.py data/ models/model.pth
 ```
 
 ### 3. Inferencia en Nuevas Imágenes
 ```bash
 python scripts/inference.py input_images/ output_masks/
-```
-
-### 4. Detección de Grietas con Filtros
-```bash
-python scripts/detection.py input_images/ output_cracks/ --gamma 0.05 --threshold 138
 ```
 
 ---
@@ -186,8 +189,8 @@ data/
 Los modelos `.pth` no están incluidos en el repositorio debido a su tamaño.
 
 **Descargar**:
-- `docks.pth` (segmentación de muros): [Enlace de descarga]
-- `cracks.pth` (detección de grietas): [Enlace de descarga]
+- `docks.pth` (segmentación de muros): [Enlace de descarga](https://drive.google.com/file/d/1daE8dQInQasZ0rQfoyqUHiAYRLQ44ysy/view?usp=sharing)
+- `cracks.pth` (detección de grietas): [Enlace de descarga](https://drive.google.com/file/d/1OSRcZYgWgD9Rs1U2NqoEW_w6Q9KxIRJI/view?usp=sharing)
 
 Colocar los archivos en la carpeta `models/`
 
@@ -244,14 +247,9 @@ El visor web interactivo ([paramento-muelle-segmentacion.es](https://www.paramen
 
 ## Metodología
 
-El código del algoritmo U-Net está basado en [segmentation_models_pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) (MIT License).
+Este proyecto se fundamenta en el Trabajo Final de Estudios *"[Detecció de deterioraments a partir d'un estudi fotogramètric per a la conservació del Moll de Barcelona](https://upcommons.upc.edu/entities/publication/0b45e17e-6a55-4826-b962-451c5c18334e)"* (Universidad Politécnica de Cataluña, 2024), que establece las bases teóricas para la detección de deterioros en infraestructuras portuarias mediante técnicas fotogramétricas.
 
-
-El enfoque de detección de grietas está basado en la investigación académica:
-
-**Trabajo Final de Estudios**:  
-*"[Detecció de deterioraments a partir d'un estudi fotogramètric per a la conservació del Moll de Barcelona](https://upcommons.upc.edu/entities/publication/0b45e17e-6a55-4826-b962-451c5c18334e)"*  
-Universidad Politécnica de Cataluña, 2024
+La implementación técnica utiliza la librería [segmentation_models_pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) (MIT License) para la arquitectura U-Net con encoder ResNet34.
 
 ---
 
