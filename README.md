@@ -47,9 +47,9 @@ Creación de máscaras de entrenamiento mediante herramienta de polígonos (modo
 - 320 máscaras train/val
 - 80 máscaras test
 
-[![Annotation Tool](docs/annotation-tool.png)](https://github.com/valeriaaguilaronofre/paramento-muelle-segmentacion/annotation-tool/)
+[![Annotation Tool](docs/annotation-tool.png)](https://valeriaaguilaronofre.github.io/paramento-muelle-segmentacion/annotation-tool/)
 
-**Acceso**: [Herramienta de Anotación](https://github.com/valeriaaguilaronofre/paramento-muelle-segmentacion/annotation-tool/)
+**Acceso**: [Herramienta de Anotación](https://valeriaaguilaronofre.github.io/paramento-muelle-segmentacion/annotation-tool/)
 
 #### 1.2. Entrenamiento U-Net
 
@@ -115,7 +115,7 @@ Aplicación web para ejecutar el modelo entrenado y visualizar resultados:
 - Visualización interactiva de resultados
 - Descarga de máscaras y métricas
 
-**Acceso**: [https://www.paramento-muelle-segmentacion.es/index.html](https://www.paramento-muelle-segmentacion.es/index.html)
+**Acceso**: [www.paramento-muelle-segmentacion.es](https://www.paramento-muelle-segmentacion.es/)
 
 ---
 
