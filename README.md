@@ -247,7 +247,7 @@ El visor web interactivo ([paramento-muelle-segmentacion.es](https://www.paramen
 
 ## Metodología
 
-Este proyecto se fundamenta en el Trabajo Final de Estudios *"[Detecció de deterioraments a partir d'un estudi fotogramètric per a la conservació del Moll de Barcelona](https://upcommons.upc.edu/entities/publication/0b45e17e-6a55-4826-b962-451c5c18334e)"* (Universidad Politécnica de Cataluña, 2024), que establece las bases teóricas para la detección de deterioros en infraestructuras portuarias mediante técnicas fotogramétricas.
+Este proyecto se fundamenta en el Trabajo Final de Estudios *"[Detecció de deterioraments a partir d'un estudi fotogramètric per a la conservació del Moll de Barcelona](https://hdl.handle.net/2117/413835)"* (Universidad Politécnica de Cataluña, 2024), que establece las bases teóricas para la detección de deterioros en infraestructuras portuarias mediante técnicas fotogramétricas.
 
 La implementación técnica utiliza la librería [segmentation_models_pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) (MIT License) para la arquitectura U-Net con encoder ResNet34.
 
